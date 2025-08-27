@@ -1,0 +1,2 @@
+ background-image:url(img6.JPEG);
+ background-image:url(img6.JPEG);
